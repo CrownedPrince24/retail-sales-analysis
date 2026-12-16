@@ -1,0 +1,82 @@
+{
+  "cleaning": {
+    "raw_rows": 541909,
+    "cancellation_rows": 9288,
+    "clean_rows": 531236,
+    "rows_missing_customer": 131580
+  },
+  "gross_sales_gbp": 10247905.13,
+  "cancelled_gbp": 475901.16,
+  "total_revenue_gbp": 9772003.97,
+  "orders": 19773,
+  "customers": 4334,
+  "avg_order_value_gbp": 494.21,
+  "monthly_revenue_gbp": {
+    "2010-12": 758167.0,
+    "2011-01": 578914.0,
+    "2011-02": 499531.0,
+    "2011-03": 679338.0,
+    "2011-04": 482154.0,
+    "2011-05": 731088.0,
+    "2011-06": 723970.0,
+    "2011-07": 676845.0,
+    "2011-08": 701382.0,
+    "2011-09": 1011365.0,
+    "2011-10": 1061718.0,
+    "2011-11": 1427125.0
+  },
+  "peak_month": "2011-11",
+  "sep_to_nov_share_of_jan_nov_2011_revenue": 0.408,
+  "saturday_invoice_lines": 0,
+  "busiest_hour": 12,
+  "busiest_weekday": "Thursday",
+  "top_products": {
+    "REGENCY CAKESTAND 3 TIER": 164459.0,
+    "WHITE HANGING HEART T-LIGHT HOLDER": 99612.0,
+    "PARTY BUNTING": 98244.0,
+    "JUMBO BAG RED RETROSPOT": 92176.0,
+    "RABBIT NIGHT LIGHT": 66662.0,
+    "PAPER CHAIN KIT 50'S CHRISTMAS ": 63715.0,
+    "ASSORTED COLOUR BIRD ORNAMENT": 58792.0,
+    "CHILLI LIGHTS": 53747.0,
+    "SPOTTY BUNTING": 42031.0,
+    "JUMBO BAG PINK POLKADOT": 41584.0
+  },
+  "uk_revenue_share": 0.848,
+  "top_non_uk_countries": {
+    "Netherlands": 283480.0,
+    "EIRE": 259380.0,
+    "Germany": 200620.0,
+    "France": 182077.0,
+    "Australia": 136922.0
+  },
+  "top_20pct_customers_revenue_share": 0.738,
+  "one_time_buyer_share": 0.346,
+  "rfm_segments": {
+    "Champions": {
+      "customers": 1309,
+      "customer_share": 0.303,
+      "revenue_share": 0.752
+    },
+    "At risk (lapsed regulars)": {
+      "customers": 642,
+      "customer_share": 0.148,
+      "revenue_share": 0.117
+    },
+    "Dormant": {
+      "customers": 1501,
+      "customer_share": 0.347,
+      "revenue_share": 0.081
+    },
+    "Loyal / promising": {
+      "customers": 613,
+      "customer_share": 0.142,
+      "revenue_share": 0.04
+    },
+    "New / occasional": {
+      "customers": 260,
+      "customer_share": 0.06,
+      "revenue_share": 0.011
+    }
+  }
+}
